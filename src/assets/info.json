@@ -1,0 +1,15 @@
+{
+  "name": "The Galactic Cantina",
+  "description": "The finest watering hole in the Outer Rim. Whether you're a weary moisture farmer or a bounty hunter looking for your next mark, our blue milk is always cold and our thermal detonators are always spicy.",
+  "address": "Spaceport Sector 4, Mos Eisley, Tatooine",
+  "hours": {
+    "Monday": "12:00 - 02:00",
+    "Tuesday": "12:00 - 02:00",
+    "Wednesday": "12:00 - 02:00",
+    "Thursday": "12:00 - 02:00",
+    "Friday": "12:00 - 04:00",
+    "Saturday": "10:00 - 04:00",
+    "Sunday": "10:00 - 00:00"
+  },
+  "contact": "Comm-link: 05-22-38"
+}

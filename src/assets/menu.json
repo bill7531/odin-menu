@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Thermal Detonator Sliders",
+    "type": "appetizer",
+    "price": 12.00,
+    "description": "Spicy krayt dragon 'beef' patties with a kick that will blow your taste buds away."
+  },
+  {
+    "name": "Endor Forest Greens",
+    "type": "appetizer",
+    "price": 9.00,
+    "description": "Hand-foraged moss and crisp leaves from the forest moon, drizzled in balsamic ewok-oil."
+  },
+  {
+    "name": "Gamorrean Garlic Bread",
+    "type": "appetizer",
+    "price": 7.50,
+    "description": "Thick-cut crusty bread smothered in green herb butter. Rough, tough, and satisfying."
+  },
+  {
+    "name": "Mos Eisley Cantina Ribs",
+    "type": "main",
+    "price": 28.00,
+    "description": "Slow-smoked bantha ribs glazed in a sticky sweet Tatooine sun-sauce. No droids allowed."
+  },
+  {
+    "name": "Twin Sun Risotto",
+    "type": "main",
+    "price": 22.00,
+    "description": "Golden saffron rice with two poached porg eggs, glowing like the horizon of a desert planet."
+  },
+  {
+    "name": "Millennium Falcon 'Chewie' Steak",
+    "type": "main",
+    "price": 38.00,
+    "description": "A thick, juicy cut of nerf steak. It might not look like much, but it's got it where it counts."
+  },
+  {
+    "name": "Carbonite Frozen Cheesecake",
+    "type": "dessert",
+    "price": 10.00,
+    "description": "A slab of cold, dense New York style cheesecake. He's no good to me warm."
+  },
+  {
+    "name": "Blue Milk Panna Cotta",
+    "type": "dessert",
+    "price": 8.00,
+    "description": "Silky smooth Bantha-milk cream topped with asteroid-sugar crumbles and a hint of mint."
+  },
+  {
+    "name": "Sith Lava Cake",
+    "type": "dessert",
+    "price": 11.00,
+    "description": "Dark chocolate cake with a molten red-currant center. Let the chocolate flow through you."
+  }
+]
